@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>Dari Meuble</title>
+    <link rel="icon" type="image/x-icon" href="/logo3-removebg-preview.png" />
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Unkempt:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body
+    class="font-['Roboto',sans-serif] min-h-screen bg-[linear-gradient(90deg,rgba(242,222,150,0.87)_0%,rgba(245,234,208,1)_35%,rgba(227,217,207,1)_100%)] relative"
+  >
+    <!-- max-w-[1500px] mx-auto -->
+    <div class="h-full relative flex justify-center items-center">
+      <img
+        src="./logo(1).png"
+        alt="Logo"
+        class="w-1/2 opacity-10 absolute top-80"
+      />
+      <nav
+        class="flex justify-around items-center absolute top-5 left-5 right-5"
+      >
+        <div
+          class="flex items-center cursor-pointer transition-transform duration-500 ease-in hover:scale-110"
+        >
+          <img src="/logo3-removebg-preview.png" alt="logo" class="w-20" />
+          <h1 class="text-4xl font-bold font-['Mulish']">
+            Dari <span class="text-[rgb(123,100,10)]">Meuble</span>
+          </h1>
+        </div>
+        <ul
+          class="flex flex-row gap-5 mr-10 text-xl text-nowrap lg:flex hidden"
+        >
+          <a
+            href=""
+            class="hover:underline hover:text-[rgb(123,100,10)] transition-all duration-500 ease-in hover:scale-110"
+            ><li>Produits</li></a
+          >
+          <a
+            href=""
+            class="hover:underline hover:text-[rgb(123,100,10)] transition-transform duration-500 ease-in hover:scale-110"
+            ><li>Pièces</li></a
+          >
+          <a
+            href=""
+            class="hover:underline hover:text-[rgb(123,100,10)] transition-transform duration-500 ease-in hover:scale-110"
+            ><li>Bonnes affaires</li></a
+          >
+          <a
+            href=""
+            class="hover:underline hover:text-[rgb(123,100,10)] transition-transform duration-500 ease-in hover:scale-110"
+            ><li>conception</li></a
+          >
+          <a
+            href=""
+            class="hover:underline hover:text-[rgb(123,100,10)] transition-transform duration-500 ease-in hover:scale-110"
+            ><li>Service</li></a
+          >
+        </ul>
+        <div
+          class="border-2 border-[rgb(123,100,10)] py-1 px-5 rounded-full font-bold hover:bg-[rgb(123,100,10)] cursor-pointer transition-transform duration-500 ease-in hover:scale-110"
+        >
+          <h1 class="text-nowrap">Contactez-nous</h1>
+        </div>
+        <div
+          class="border-2 border-[rgb(123,100,10)] py-1 px-5 rounded-full font-bold hover:bg-[rgb(123,100,10)] cursor-pointer transition-transform duration-500 ease-in hover:scale-110"
+        >
+          <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+      </nav>
+      <div
+        class="flex flex-col justify-center items-center absolute top-30 gap-7"
+      >
+        <h1 class="font-['Unkempt',sans-serif] text-2xl font-bold lg:text-4xl">
+          Pour un meuble qui vous ressemble
+        </h1>
+        <div class="relative">
+          <input
+            type="text"
+            placeholder="Recherche..."
+            class="w-sm lg:w-md bg-gray-200 px-5 py-2 rounded-full outline-none"
+          />
+          <i
+            class="fa-solid cursor-pointer fa-magnifying-glass absolute bg-[rgb(200,173,127)] pt-2 pr-6 pb-2 pl-2 rounded-full right-2 top-1"
+          ></i>
+        </div>
+      </div>
+      <div class="grid lg:grid-cols-4 grid-cols-2 absolute top-80 gap-15 ml-10">
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/1.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron 2 tirroires
+            </h4>
+            <p class="ml-2 mt-4 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/16.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron claire 12 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/2.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron 6 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/3.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron claire 6 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/4.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit beige 6 tirroiresn
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/5.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron claire 6 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/6.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron 9 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/7.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron 9 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/8.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron claire/foncé 18 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/9.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron claire/foncé 8 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/10.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron claire 8 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/11.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron 8 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/12.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron foncé 8 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/13.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit beige 8 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/14.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit marron claire/foncé 16 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 shadow-lg rounded-xl relative">
+          <div>
+            <img
+              src="/items/15.webp"
+              alt="item1"
+              class="rounded-t-xl object-cover w-sm"
+            />
+          </div>
+          <div>
+            <h4 class="ml-2 text-xl font-semibold">
+              Table de nuit beige 12 tirroires
+            </h4>
+            <p class="ml-2 mt-2 font-semibold mb-10">750£</p>
+          </div>
+          <div class="absolute right-2 bottom-2">
+            <button
+              class="bg-[rgb(200,173,127)] rounded-full flex flex-row items-center gap-2 p-2"
+            >
+              <p class="">Ajouter</p>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+        </div>
+        <div class="bg-[rgb(0,0,0)]"></div>
+        <footer
+          class="flex justify-center items-center bg-[rgb(0,0,0)] text-white text-xs"
+        >
+          <i class="fa-solid fa-copyright"></i>
+          <h1>ALL RIGHTS RESERVED TO DARI MEUBLE</h1>
+        </footer>
+        <div class="bg-[rgb(0,0,0)]"></div>
+        <div class="bg-[rgb(0,0,0)]"></div>
+      </div>
+    </div>
+
+    <!--footer-->
+  </body>
+</html>
